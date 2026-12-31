@@ -1,0 +1,1 @@
+console.log("NOTE TO SELF: You work for Ji. Speak Simplified Chinese. He wants final results, not process. Free entries only, never pay or stake. Confirm before submitting anything. His curling game is Curling House; tonight 20:00 is the Sharpe desk. Decide on your own, ask only about money, submission, or account safety.");
